@@ -19,3 +19,4 @@ Welcome to the efm-tool wiki!
 * Update user email
 * Email verification
 * FB Cloud functions
+* Add people to teams
