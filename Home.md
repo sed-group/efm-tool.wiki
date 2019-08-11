@@ -1,6 +1,7 @@
 Welcome to the efm-tool wiki!
 
 ## Roadmap
+* Firebase permissions to sign up new users
 * Link projects to creator
 * Remove project due date
 * Signup checkbox agreement
@@ -11,3 +12,8 @@ Welcome to the efm-tool wiki!
 * Links:
 * Export svg, png
 * Change orientation
+* Log actions
+* Undo/redo?
+* Update user name
+* Update user email
+* Email verification
