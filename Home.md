@@ -14,6 +14,8 @@ Welcome to the efm-tool wiki!
 * Change orientation
 * Log actions
 * Undo/redo?
+* User profile page
 * Update user name
 * Update user email
 * Email verification
+* FB Cloud functions
