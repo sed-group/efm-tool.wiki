@@ -1,18 +1,14 @@
 Welcome to the efm-tool wiki!
 
 ## Roadmap
-* Firebase permissions to sign up new users
 * Signup checkbox agreement
-* Terms and conditions
 * Rename projects
 * Diagram to tree
-* Create new FR, DS, CC, C
 * Links properties?
 * Export svg, png
 * Change orientation
 * Log actions
 * Undo/redo?
-* User profile page
 * Update user name
 * Update user email
 * Email verification
@@ -22,3 +18,7 @@ Welcome to the efm-tool wiki!
 DONE
 * Link projects to creator
 * Remove project due date
+* Firebase permissions to sign up new users
+* User profile page
+* Create new FR, DS, CC, C
+* Terms and conditions
